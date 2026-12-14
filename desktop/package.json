@@ -67,7 +67,7 @@
     "electron@43.4.1": true
   },
   "dependencies": {
-    "mammoth": "^1.13.0",
+    "mammoth": "^1.13.1",
     "pdf-parse": "^2.4.5"
   }
 }
